@@ -11,15 +11,16 @@ interface Props {
   description?: string;
   image?: string;
   locale?: Locale;
+  robots?: string;
 }
 
-const { title, description = SITE.description, image = '/og-image.png', locale = 'en' } = Astro.props;
+const { title, description = SITE.description, image = '/og-image.png', locale = 'en', robots = 'index, follow' } = Astro.props;
 ---
 
 <!doctype html>
 <html lang={locale === 'zh' ? 'zh-CN' : SITE.locale}>
   <head>
-    <BaseHead title={title} description={description} image={image} />
+    <BaseHead title={title} description={description} image={image} robots={robots} />
   </head>
   <body id="top" class="bg-paper text-ink min-h-screen">
     <Header locale={locale} />

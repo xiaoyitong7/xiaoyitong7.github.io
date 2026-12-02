@@ -6,9 +6,10 @@ interface Props {
   title: string;
   description?: string;
   image?: string;
+  robots?: string;
 }
 
-const { title: pageTitle, description: pageDescription, image } = Astro.props;
+const { title: pageTitle, description: pageDescription, image, robots = 'index, follow' } = Astro.props;
 
 const fullTitle = pageTitle.includes(SITE.name) ? pageTitle : `${pageTitle} · ${SITE.name}`;
 const description = pageDescription || SITE.description;
@@ -61,8 +62,8 @@ const chineseURL = new URL(chinesePath, Astro.site);
 <link rel="manifest" href="/site.webmanifest" />
 
 {/* Optional */}
-<meta name="robots" content="index, follow" />
-<meta name="theme-color" content="#050505" />
+<meta name="robots" content={robots} />
+<meta name="theme-color" content="#030806" />
 
 {/* View Transition API */}
 <ClientRouter />

@@ -10,7 +10,7 @@ const SITE_URL = 'https://xiaoyitong7.github.io';
 export default defineConfig({
   site: SITE_URL,
 
-  integrations: [sitemap(), react()],
+  integrations: [sitemap({ filter: (page) => !page.includes('/lab/') }), react()],
 
   // Prefetches internal links on hover/viewport entry for near-instant navigation.
   prefetch: true,

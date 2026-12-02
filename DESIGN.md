@@ -13,7 +13,7 @@ The portfolio is a living interaction casefile: dark, editorial and technically 
 
 1. Lead with product thinking, then show craft and implementation evidence.
 2. Use real interfaces and honest prototype status; never invent metrics or outcomes.
-3. Keep the global shell neutral so each case study can own one restrained accent colour.
+3. Use deep emerald as the global spatial identity while each case study retains one restrained accent colour.
 4. Motion must clarify hierarchy and progress, not delay access to content.
 5. At 390px, every key action and caption must remain legible without horizontal scrolling.
 
@@ -21,21 +21,23 @@ The portfolio is a living interaction casefile: dark, editorial and technically 
 
 ### Colour
 
-- Page: `#050505`
-- Surface: `#101010`
-- Line: `#252525`
-- Primary text: `#F5F5F2`
-- Secondary text: `#A1A1A1`
+- Page: `#030806`
+- Surface: `#07110D`
+- Line: `#183128`
+- Primary text: `#EAF5EF`
+- Secondary text: `#93A89D`
+- Observatory emerald: `#0D5C45`
+- Signal mint: `#79E6B5`
 - Product case graphite: `#11140C`
 - Product case lime: `#D8E85C`
 - Project accents: Fandom MBTI `#D8E85C`, Oyster `#65D5FF`, Divine `#82D3A2`, Liquidity `#F2C230`, Traces `#C58CFF`.
 
-The home page remains near-black. Accent colour is reserved for project identity, focus feedback and small information labels; it does not replace body text.
+The home page remains near-black with an emerald nebula field. Project accents identify individual project cores and small information labels; they do not replace body text.
 
 ### Typography
 
 - Display: Helvetica Neue, Helvetica, Arial, sans-serif.
-- Body: Inter, system sans-serif.
+- Body: Helvetica Neue, Helvetica, Arial, system sans-serif.
 - Metadata: SFMono-Regular, Consolas, Liberation Mono, monospace.
 - Display text uses tight tracking and compact leading. Body copy stays between 60 and 75 characters per line when practical.
 
@@ -52,13 +54,13 @@ The home page remains near-black. Accent colour is reserved for project identity
 
 Sticky, translucent and quiet. The identity stays left; About, Work and Contact remain available without competing with the page title.
 
-### Hero
+### Observatory entry and hero
 
-The primary title is no more than two lines. The role is visually subordinate to the name, and one clear Work action follows the positioning statement.
+The entry poster offers two distinct paths: enter the WebGL observatory or move directly to selected work. The primary hero title remains two lines and readable HTML content stays above the visual field.
 
-### Work cards
+### Project observations
 
-Cards share the same media ratio, border, padding and footer anchor. The featured product case uses a wide split layout; the four supporting projects use an equal four-column grid at desktop sizes.
+Five project observations appear in the order Fandom MBTI, Divine Echo, Traces of Evaluation, Liquidity Compensation Operation and Oyster Reef Revival. Real project images and DOM links remain available when WebGL is disabled.
 
 ### Case studies
 
@@ -66,16 +68,16 @@ Every case starts with title, Type, Date, Role and a concise summary. Sections r
 
 ## Motion
 
-- Section reveals: 750–820ms, `cubic-bezier(.2,.7,.2,1)`, short vertical travel.
-- Card hover: 300ms border/translation; image scale no more than 1.025.
-- Particle background: 200 desktop particles, capped at 96 on mobile; pause when the page is hidden.
-- `prefers-reduced-motion` disables particles, transforms, smooth scrolling and reveal transitions.
+- Scroll progress drives camera travel through the project field via GSAP ScrollTrigger.
+- Project focus transitions last about 600ms and communicate navigation into a case study.
+- The scene uses 20,000 star particles on desktop and 6,000 on mobile, with DPR capped at 1.5 and 1 respectively.
+- `prefers-reduced-motion`, unavailable WebGL and context loss switch to the static emerald field with full DOM content.
 
 ## Responsive behaviour
 
-- 1440px: featured split layout and four equal supporting cards.
-- 768px: featured split where space allows; supporting work becomes two columns.
-- 390px: all case cards and content become one column; metadata divisions become stacked; navigation remains usable without overflow.
+- 1440px: complete WebGL field, asymmetric project observations and desktop bloom.
+- 768px: full content layout with a lighter renderer path.
+- 390px: one-column observations, 6,000 particles, DPR 1 and a compact entry poster without horizontal overflow.
 
 ## Content rules
 

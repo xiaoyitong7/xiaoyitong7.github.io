@@ -23,12 +23,13 @@ Yitong is a final-year Digital Media Art student at Xiamen University who works 
 
 ## Operating Context
 
-The site is an English-language, responsive portfolio reviewed primarily on desktop and mobile. It contains a homepage, a work index and five case studies. The Fandom MBTI case includes authentic Chinese WeChat Mini Program interfaces. The site is currently delivered as a local Astro project and may be deployed later.
+The site is a bilingual responsive portfolio reviewed primarily on desktop and mobile. It contains a homepage, a work index and five case studies. The Fandom MBTI case includes authentic Chinese WeChat Mini Program interfaces. It is deployed as a static Astro site on GitHub Pages.
 
 ## Capabilities and Constraints
 
 - Astro 7, Tailwind CSS 4, React and static Astro content collections.
-- Black site shell with the existing React Bits particle background.
+- Near-black and deep-emerald site shell with a lazy-loaded Three.js observatory on the homepage.
+- The entry poster and all portfolio content remain usable without WebGL.
 - Existing project URLs and navigation names remain stable.
 - Case studies use real project material. Do not invent users, conversion rates, research findings, commercial outcomes or launch status.
 - Fandom MBTI is a working prototype and not a formally launched product.
@@ -41,7 +42,7 @@ The site is an English-language, responsive portfolio reviewed primarily on desk
 - Role: Interaction Designer.
 - Voice: clear, grounded, concise and confident without sounding corporate or overstating student work.
 - Keep the dark editorial shell, project-specific color worlds, 16px card radius, capsule controls, reveal motion and reduced-motion alternatives.
-- Main site copy remains English; authentic Mini Program screenshots may remain Chinese.
+- English and Chinese routes share the same structure; authentic Mini Program screenshots remain Chinese.
 
 ## Evidence on Hand
 
